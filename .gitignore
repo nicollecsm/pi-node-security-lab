@@ -1,0 +1,18 @@
+# Live configs and secrets: never committed
+bitcoin.conf
+.cookie
+*.env
+id_*
+*.key
+*.pem
+wallet*.dat
+wallets/
+
+# Raw captures and logs: sanitise first, then copy into evidence/
+*.pcap
+*.pcapng
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
